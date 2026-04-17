@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Demes Ribeiro Machado</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body class="dark-theme">
+
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="logo">Dev<span>.Demes</span></div>
+            
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+
+            <div class="nav-controls">
+                <button id="theme-toggle" class="theme-btn">
+                    <svg id="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></svg>
+                </button>
+                
+                <div class="menu-toggle" id="mobile-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="hero" class="hero section">
+            <div class="hero-container">
+                <div class="hero-text">
+                    <p class="greeting">Olá, meu nome é</p>
+                    <h1>Demes Ribeiro Machado</h1>
+                    <p class="bio-short">Sou estudante de Tecnologia em Sistemas para Internet pela Universidade Estadual, polo de Colônia do Gurguéia Piauí, Piauí. </p>
+                    <div class="cta-buttons">
+                        <a href="#projetos" class="btn primary">Ver meus projetos</a>
+                        <a href="#contato" class="btn secondary">Entrar em contato</a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <img src="perfil.jpeg" alt="Foto de Perfil" class="hero-profile-pic">
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="section">
+            <h3 class="section-title">Sobre Mim</h3>
+            <div class="content-wrapper">
+                <p>Empreendedor nato, atualmente vivo nos negócios na area da panificação! Mas sabendo que a Tecnologia se faz presente e nos impulsiona a conhecê-la, por isso estou aqui na primeira formação superior em Tecnologia!</p>
+            </div>
+        </section>
+
+        <section id="habilidades" class="section">
+            <h3 class="section-title">Habilidades Técnicas</h3>
+            <div class="skills-grid">
+                <span class="skill-tag">HTML5</span>
+                <span class="skill-tag">CSS3</span>
+                <span class="skill-tag">JavaScript / React</span>
+            </div>
+        </section>
+
+        <section id="projetos" class="section">
+            <h3 class="section-title">Projetos em Destaque</h3>
+            <div id="projects-container" class="projects-grid"></div>
+        </section>
+
+        <section id="contato" class="section">
+            <div class="contact-box">
+                <h2>Vamos construir algo juntos?</h2>
+                <p>Minha caixa de entrada está sempre aberta para novas experiências.</p>
+                <a href="mailto:demes947@gmail.com" class="btn primary">Diga Olá</a>
+                <a href="https://www.instagram.com.br/demesmachado" class="btn primary">Instagram</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Projetado e Desenvolvido por Demes Ribeiro Machado.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
