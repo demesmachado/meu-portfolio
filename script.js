@@ -5,15 +5,15 @@ const meusProjetos = [
         titulo: "Meu Portfolio",
         tecnologias: ["HTML", "CSS", "JavaScript"],
         imagem: "./projeto.png", 
-        linkRepo: "#",
-        linkDeploy: "#"
+        linkRepo: "https://github.com/demesmachado/meu-portfolio",
+        linkDeploy: "https://demesmachado.github.io/meu-portfolio/"
     },
     {
         titulo: "Meu Portfolio - React -",
         tecnologias: ["React", "CSS", "Vite"],
         imagem: "./projeto.png", 
-        linkRepo: "#",
-        linkDeploy: "#"
+        linkRepo: "https://github.com/demesmachado/meu-portfolio-react",
+        linkDeploy: "https://meu-portfolio-react-liard.vercel.app/"
     },
 ];
 
